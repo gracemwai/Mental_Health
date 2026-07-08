@@ -26,14 +26,14 @@ def get_response(mood):
         return "I may not fully understand, but I'm here for you ."
 
 def mental_health_assistant():
-    print(" Welcome to your Mental Health Assistant")
-    print("Type 'exit' anytime to quit.\n")
+    print(f" Welcome to your Mental Health Assistant")
+    print(f"Type 'exit' anytime to quit.\n")
 
     while True:
         mood = input("How are you feeling today? ")
 
         if mood.lower() == "exit":
-            print("Take care of yourself . Goodbye!")
+            print(f"Take care of yourself . Goodbye!")
             break
 
         response = get_response(mood)
